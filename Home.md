@@ -14,6 +14,21 @@
 7. What are data- attributes good for?
 8. Consider HTML5 as an open web platform. What are the building blocks of HTML5?
 9. Describe the difference between a cookie, sessionStorage and localStorage.
+    (or)
+   What is HTML5 Web Storage? Explain localStorage and sessionStorage.
+**Answer**:
+With HTML5, web pages can store data locally within the user’s browser.
+
+Earlier, this was done with cookies. However, Web Storage is more secure and faster. The data is not included with every server request, but used ONLY when asked for.
+
+The data is stored in name/value pairs, and a web page can only access data stored by itself. Unlike cookies, the storage limit is far larger (at least 5MB) and information is never transferred to the server.
+
+The difference between localStorage and sessionStorage involves the lifetime and scope of the storage.
+
+Data stored through localStorage is permanent: it does not expire and remains stored on the user’s computer until a web app deletes it or the user asks the browser to delete it. SessionStorage has the same lifetime as the top-level window or browser tab in which the script that stored it is running. When the window or tab is permanently closed, any data stored through sessionStorage is deleted.
+
+Both forms of storage are scoped to the document origin so that documents with different origins will never share the stored objects. But sessionStorage is also scoped on a per-window basis. If a user has two browser tabs displaying documents from the same origin, those two tabs have separate sessionStorage data: the scripts running in one tab cannot read or overwrite the data written by scripts in the other tab, even if both tabs are visiting exactly the same page and are running exactly the same scripts.
+
 10. Describe the difference between &lt;script&gt;,&lt;script async&gt; and &lt;script defer&gt;.
 11. Why is it generally a good idea to position CSS &lt;link&gt;s between &lt;head&gt;&lt;/head&gt; and JS &lt;script&gt;s just before &lt;/body&gt;? Do 13. you know any exceptions?
 14. What is progressive rendering?
@@ -30,20 +45,22 @@ Provide a stricter parsing standard to simplify error handling, ensure more cons
 Provide better cross-platform support (i.e., to work well whether running on a PC, Tablet, or Smartphone).
 
 17. What are some of the key new features in HTML5?
-**Answer**: 
-Key new features of HTML5 include:
 
-*Improved support for embedding graphics, audio, and video content via the new &lt;canvas&gt;, &lt;audio&gt;, and &lt;video&gt; tags.
-*Extensions to the JavaScript API such as geolocation and drag-and-drop as well for storage and caching.
-*Introduction of “web workers”.
-*Several new semantic tags were also added to complement the structural logic of modern web applications. These include the &lt;main&gt;, &lt;nav&gt;, &lt;article&gt;, &lt;section&gt;, &lt;header&gt;, &lt;footer&gt;, and &lt;aside&gt; tags.
-*New form controls, such as &lt;calendar&gt;, &lt;date&gt;, &lt;time&gt;, &lt;email&gt;, &lt;url&gt;, and &lt;search&gt;.
+**Answer**: Key new features of HTML5 include:
+
+*+ Improved support for embedding graphics, audio, and video content via the new &lt;canvas&gt;, &lt;audio&gt;, and &lt;video&gt; tags.
+*+ Extensions to the JavaScript API such as geolocation and drag-and-drop as well for storage and caching.
+*+ Introduction of “web workers”.
+*+ Several new semantic tags were also added to complement the structural logic of modern web applications. These include the &lt;main&gt;, &lt;nav&gt;, &lt;article&gt;, &lt;section&gt;, &lt;header&gt;, &lt;footer&gt;, and &lt;aside&gt; tags.
+*+ New form controls, such as &lt;calendar&gt;, &lt;date&gt;, &lt;time&gt;, &lt;email&gt;, &lt;url&gt;, and &lt;search&gt;.
 
 18. What are “web workers”?
+
 **Answer**: [Web workers](http://www.w3schools.com/html/html5_webworkers.asp) at long last bring multi-threading to JavaScript.
 
 A web worker is a script that runs in the background (i.e., in another thread) without the page needing to wait for it to complete. The user can continue to interact with the page while the web worker runs in the background. Workers utilize thread-like message passing to achieve parallelism.
 
 19. 
+
 ## CSS Questions
 
