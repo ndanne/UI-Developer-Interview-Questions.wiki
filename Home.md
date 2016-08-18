@@ -4,7 +4,8 @@
 
 ## HTML Questions
 **What's the difference between full standards mode, almost standards mode and quirks mode?**
-1. What does a doctype do?
+
+1. What does a *doctype* do?
 2. What's the difference between full standards mode, almost standards mode and quirks mode?
 3. What's the difference between HTML and XHTML?
 4. Are there any problems with serving pages as application/xhtml+xml?
@@ -17,6 +18,7 @@
 11. Why is it generally a good idea to position CSS <link>s between <head></head> and JS <script>s just before </body>? Do 13. you know any exceptions?
 14. What is progressive rendering?
 15. Have you used different HTML templating languages before?
+
 16. What were some of the key goals and motivations for the HTML5 specification?
 **Answer**: HTML5 was designed to replace both HTML 4, XHTML, and the HTML DOM Level 2.
 
