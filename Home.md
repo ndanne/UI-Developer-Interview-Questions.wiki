@@ -14,8 +14,8 @@
 7. What are data- attributes good for?
 8. Consider HTML5 as an open web platform. What are the building blocks of HTML5?
 9. Describe the difference between a cookie, sessionStorage and localStorage.
-10. Describe the difference between &lsquo;script&rsquo;, &lsquo;script async&rsquo; and &lsquo;script defer&rsquo;.
-11. Why is it generally a good idea to position CSS <link>s between <head></head> and JS <script>s just before </body>? Do 13. you know any exceptions?
+10. Describe the difference between &lt;script&gt;,&lt;script async&gt; and &lt;script defer&gt;.
+11. Why is it generally a good idea to position CSS &lt;link&gt;s between &lt;head&gt;&lt;/head&gt; and JS &lt;script&gt;s just before &lt;/body&gt;? Do 13. you know any exceptions?
 14. What is progressive rendering?
 15. Have you used different HTML templating languages before?
 
