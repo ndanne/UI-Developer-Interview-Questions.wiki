@@ -56,4 +56,4 @@ AngularJS has changed the way to web development. It is not based on jQuery to p
 _AngularJS directives for form validation_
 Here is a list of AngularJS directive which can be applied on an input field to validate its value.
 
-   <input type="text" ng-model="{ string }" [name="{ string }"] [ng-required="{ boolean }"] [ng-minlength="{ number }"] [ng-maxlength="{ number }"] [ng-pattern="{ string }"] [ng-change="{ string }"]> </input>
+   &lt;input type="text" ng-model="{ string }" [name="{ string }"] [ng-required="{ boolean }"] [ng-minlength="{ number }"] [ng-maxlength="{ number }"] [ng-pattern="{ string }"] [ng-change="{ string }"] &gt;
