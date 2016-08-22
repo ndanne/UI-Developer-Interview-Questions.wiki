@@ -94,9 +94,9 @@ The run block is a great place to put event handlers that need to be executed at
 
 **Filter Example**
 
-    &lt;script type="text/javascript"&gt;
+    <script type="text/javascript>
      {{ 14 | currency }} //returns $14.00 
      {{ 1234 | number:2 }} //returns 1,234.00
-    &lt;/script&gt;
+    </script>
 
 
