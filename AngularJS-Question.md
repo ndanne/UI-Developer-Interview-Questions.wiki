@@ -53,10 +53,28 @@ AngularJS has changed the way to web development. It is not based on jQuery to p
 
 **Ans.** AngularJS provides you built-in validation directives to validate form client side. This makes your life pretty easy to handle client-side form validations without adding a lot of extra effort. AngularJS form validations are based on the HTML5 form validators.
 
-_AngularJS directives for form validation_
+**_AngularJS directives for form validation_**
 Here is a list of AngularJS directive which can be applied on an input field to validate its value.
 
    &lt;input type="text" ng-model="{ string }" 
    [name="{ string }"] [ng-required="{ boolean }"] 
    [ng-minlength="{ number }"] [ng-maxlength="{ number }"] 
    [ng-pattern="{ string }"] [ng-change="{ string }"] &gt;
+
+**Q21. What is difference between config() and run() method in AngularJS?**
+
+**Ans. Configuration block** – This block is executed during the provider registration and configuration phase. Only providers and constants can be injected into configuration blocks. This block is used to inject module wise configuration settings to prevent accidental instantiation of services before they have been fully configured. This block is created using config() method.
+
+    angular.module('myModule', []). 
+    config(function (injectables) { // provider-injector 
+    // This is an example of config block. 
+    // You can have as many of these as you want. 
+    // You can only inject Providers (not instances) 
+    // into config blocks. 
+    }). run(function (injectables) { 
+    // instance-injector 
+    // This is an example of a run block. 
+    // You can have as many of these as you want. 
+    // You can only inject instances (not Providers) 
+    // into run blocks 
+    });
