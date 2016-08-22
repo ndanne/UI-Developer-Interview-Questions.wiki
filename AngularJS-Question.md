@@ -7,6 +7,7 @@ AngularJS has changed the way to web development. It is not based on jQuery to p
 **Q2. Why to use AngularJS?**
 
 **Ans.** There are following reasons to choose AngularJS as a web development framework:
+
 1. It is based on MVC pattern which helps you to organize your web apps or web application properly.
 2. It extends HTML by attaching directives to your HTML markup with new attributes or tags and expressions in order to define very powerful templates.
 3. It also allows you to create your own directives, making reusable components that fill your needs and abstract your DOM manipulation logic.
@@ -21,8 +22,12 @@ AngularJS has changed the way to web development. It is not based on jQuery to p
 **Ans.** There are following advantages of AngularJS:
 
 **Data Binding** - AngularJS provides a powerful data binding mechanism to bind data to HTML elements by using scope.
+
 **Customize & Extensible** - AngularJS is customized and extensible as per you requirement. You can create your own custom components like directives, services etc.
+
 ** Code Reusability** - AngularJS allows you to write code which can be reused. For example custom directive which you can reuse.
 **Support** – AngularJS is mature community to help you. It has widely support over the internet. Also, AngularJS is supported by Google which gives it an advantage.
+
 **Compatibility** - AngularJS is based on JavaScript which makes it easier to integrate with any other JavaScript library and runnable on browsers like IE, Opera, FF, Safari, Chrome etc.
+
 **Testing** - AngularJS is designed to be testable so that you can test your AngularJS app components as easy as possible. It has dependency injection at its core, which makes it easy to test.
