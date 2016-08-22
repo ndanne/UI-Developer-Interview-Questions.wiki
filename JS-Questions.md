@@ -65,7 +65,7 @@
         }     
      }
      return factors;
-   }
+     }
 
 > primeFactors(69);
   = [3, 23] 
