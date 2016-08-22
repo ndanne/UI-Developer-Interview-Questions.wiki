@@ -17,7 +17,7 @@ AngularJS has changed the way to web development. It is not based on jQuery to p
 7. It supports dependency injection which helps you to test your angular app code very easily.
 8. Also, AngularJS is mature community to help you. It has widely support over the internet.
 
-**Q4. What are the advantages of AngularJS?**
+**Q3. What are the advantages of AngularJS?**
 
 **Ans.** There are following advantages of AngularJS:
 
@@ -25,9 +25,36 @@ AngularJS has changed the way to web development. It is not based on jQuery to p
 
 **Customize & Extensible** - AngularJS is customized and extensible as per you requirement. You can create your own custom components like directives, services etc.
 
-** Code Reusability** - AngularJS allows you to write code which can be reused. For example custom directive which you can reuse.
+**Code Reusability** - AngularJS allows you to write code which can be reused. For example custom directive which you can reuse.
+
 **Support** – AngularJS is mature community to help you. It has widely support over the internet. Also, AngularJS is supported by Google which gives it an advantage.
 
 **Compatibility** - AngularJS is based on JavaScript which makes it easier to integrate with any other JavaScript library and runnable on browsers like IE, Opera, FF, Safari, Chrome etc.
 
 **Testing** - AngularJS is designed to be testable so that you can test your AngularJS app components as easy as possible. It has dependency injection at its core, which makes it easy to test.
+
+**Q4. What are AngularJS features?**
+
+1. Modules
+2. Directives
+3. Templates
+4. Scope
+5. Expressions
+6. Data Binding
+7. MVC (Model, View & Controller)
+8. Validations
+9. Filters
+10. Services
+11. Routing
+12. Dependency Injection
+13. Testing
+
+**Q5. How to apply validation in AngularJS?**
+
+**Ans.** AngularJS provides you built-in validation directives to validate form client side. This makes your life pretty easy to handle client-side form validations without adding a lot of extra effort. AngularJS form validations are based on the HTML5 form validators.
+
+_AngularJS directives for form validation_
+Here is a list of AngularJS directive which can be applied on an input field to validate its value.
+<code>
+<input type="text" ng-model="{ string }" [name="{ string }"] [ng-required="{ boolean }"] [ng-minlength="{ number }"] [ng-maxlength="{ number }"] [ng-pattern="{ string }"] [ng-change="{ string }"]> </input>
+</code>
