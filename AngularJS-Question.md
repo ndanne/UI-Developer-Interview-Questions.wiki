@@ -99,4 +99,13 @@ The run block is a great place to put event handlers that need to be executed at
      {{ 1234 | number:2 }} //returns 1,234.00
     </script>
 
+**Q34. What is auto bootstrap process in AngularJS?**
 
+**Ans.** Angular initializes automatically upon DOMContentLoaded event or when the angular.js script is downloaded to the browser and the document.readyState is set to complete. At this point AngularJS looks for the **ng-app** directive which is the root of angular app compilation and tells about AngularJS part within DOM. When the **ng-app** directive is found then Angular will:
+
+1. Load the module associated with the directive.
+2. Create the application injector.
+3. Compile the DOM starting from the ng-app root element.
+
+This process is called auto-bootstrapping.
+![bootstrap](http://www.dotnet-tricks.com/Content/images/angularjs/bootstrap.png)
