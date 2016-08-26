@@ -4,7 +4,6 @@
 
 ## HTML Questions
 
-***
 1. What does a *doctype* do?
 
 2. What's the difference between full standards mode, almost standards mode and quirks mode?
