@@ -2,10 +2,8 @@
 
 # Welcome to the UI-Developer-Interview-Questions wiki!
 
-# Interview Questions
-
 ## HTML Questions
-**What's the difference between full standards mode, almost standards mode and quirks mode?**
+
 ***
 1. What does a *doctype* do?
 
@@ -29,8 +27,7 @@
 
    What is HTML5 Web Storage? Explain localStorage and sessionStorage.
 
-**Answer**:
-With HTML5, web pages can store data locally within the user’s browser.
+**Answer**: With HTML5, web pages can store data locally within the user’s browser.
 
 * Earlier, this was done with cookies. However, Web Storage is more secure and faster. The data is not included with every server request, but used ONLY when asked for.
 
