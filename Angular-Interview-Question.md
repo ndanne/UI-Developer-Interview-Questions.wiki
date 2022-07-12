@@ -1,3 +1,13 @@
+What is the difference between pipe and Directives?
+Why can't we use Directive's in place of pipes?
+
+What are Directive HostListners and HostEvents?
+
+What area the Why to share Data between Angular Componets?
+
+Which is the best why to share data in sibling components Service or State Management tool.?
+
+
 What is the difference between Observable and a Subject in rxjs?
 
 **Observables**
