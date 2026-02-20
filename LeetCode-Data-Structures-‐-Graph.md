@@ -52,3 +52,42 @@ Constraints:
 prerequisites[i].length == 2
 0 <= ai, bi < numCourses
 All the pairs prerequisites[i] are unique.
+
+3. Pacific Atlantic Waterflow
+You have a rectangular island with heights given for each cell. Water can flow from a cell to its neighboring cells if they are at the same or lower height. The island is bordered by the Pacific Ocean on the left and top, and the Atlantic Ocean on the right and bottom.
+Find and return the coordinates of cells where water can flow to both the Pacific and Atlantic Oceans.
+
+Example 1:
+
+<img width="573" height="573" alt="image" src="https://github.com/user-attachments/assets/272be95a-9b24-4496-a43c-ee3aa131b20f" />
+
+Input: heights = `[[1,2,2,3,5],[3,2,3,4,4],[2,4,5,3,1],[6,7,1,4,5],[5,1,1,2,4]]`
+Output: `[[0,4],[1,3],[1,4],[2,2],[3,0],[3,1],[4,0]]`
+
+Example 2:
+Input: heights = `[[1]]`
+Output: `[[0,0]]`
+
+4. Number of Islands
+Count the number of islands in a 2D grid, where each '1' represents land, and '0' represents water. Islands are connected vertically or horizontally, and are surrounded by water on all sides.
+
+Example 1:
+Input: grid = `[
+  ["1","1","1","1","0"],
+  ["1","1","0","1","0"],
+  ["1","1","0","0","0"],
+  ["0","0","0","0","0"]
+]`
+Output: 1
+
+Example 2:
+Input: grid = `[
+  ["1","1","0","0","0"],
+  ["1","1","0","0","0"],
+  ["0","0","1","0","0"],
+  ["0","0","0","1","1"]
+]`
+
+
+
+
