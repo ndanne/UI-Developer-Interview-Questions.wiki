@@ -10,7 +10,7 @@ Each node in the graph has an integer value, and the graph is represented by a l
 _You need to return the reference to the cloned graph, where the first node has a value of 1._
 
 Example 1:
-<img width="2008" height="2210" alt="image" src="https://github.com/user-attachments/assets/c820fabf-a986-4d5f-b2b9-74339c9a4dfe" />
+<img width="750" height="820" alt="image" src="https://github.com/user-attachments/assets/c820fabf-a986-4d5f-b2b9-74339c9a4dfe" />
 
 Input: adjList = [[2,4],[1,3],[2,4],[1,3]]
 Output: [[2,4],[1,3],[2,4],[1,3]]
