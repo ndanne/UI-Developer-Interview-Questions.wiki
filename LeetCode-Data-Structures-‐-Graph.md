@@ -18,8 +18,17 @@ Explanation: The new interval [4,8] overlaps with [3,5], [6,7], and [8,10], so t
 Given a list of intervals [start, end], merge overlapping intervals to create a list of non-overlapping intervals that cover all input intervals.
 Example 1:
 * Input: `intervals = [[1,3],[2,6],[8,10],[15,18]]`
-* Output: [[1,6],[8,10],[15,18]]
+* Output: `[[1,6],[8,10],[15,18]]`
 > * Explanation: Intervals [1,3] and [2,6] overlap, so they are merged into [1,6].
+Example 2:
+* Input: `intervals = [[1,4],[4,5]]`
+* Output: `[[1,5]]`
+> * Explanation: Intervals [1,4] and [4,5] overlap, so they are merged into [1,5].
+
+Constraints:
+> * 1 <= intervals.length <= 10^4
+> * Each interval has length 2.
+> * 0 <= starti <= endi <= 10^4
 
 ## ## Graph
 
@@ -193,4 +202,4 @@ Output: 1
 
 Note:
 No duplicate edges will appear in edges.
-Since all edges are undirected, [0, 1] is the same as [1, 0] and will not appear together in edges.
+Since all edges are undirected, [0, 1] is the same as [1, 0] and will not appear together in edges.* 
