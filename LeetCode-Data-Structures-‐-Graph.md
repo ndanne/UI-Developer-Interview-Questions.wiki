@@ -1,4 +1,28 @@
+## Interval
+
+### 1. Insert Interval
+
+You are given a list of non-overlapping intervals sorted by their start points. You are also given a new interval [start, end].
+Insert the new interval into the list of intervals, merging any overlapping intervals if necessary. Return the updated list of intervals.
+
+Example 1:
+Input: `intervals = [[1,3],[6,9]], newInterval = [2,5]`
+Output: `[[1,5],[6,9]]`
+
+Example 2:
+Input: `intervals = [[1,2],[3,5],[6,7],[8,10],[12,16]], newInterval = [4,8]`
+Output: `[[1,2],[3,10],[12,16]]`
+Explanation: The new interval [4,8] overlaps with [3,5], [6,7], and [8,10], so they are merged into [3,10].
+
+### 2. Merge Interval
+Given a list of intervals [start, end], merge overlapping intervals to create a list of non-overlapping intervals that cover all input intervals.
+Example 1:
+* Input: `intervals = [[1,3],[2,6],[8,10],[15,18]]`
+* Output: [[1,6],[8,10],[15,18]]
+> * Explanation: Intervals [1,3] and [2,6] overlap, so they are merged into [1,6].
+
 ## ## Graph
+
 ### ### 1. Clone Graph
 
 Given a connected undirected graph represented as an adjacency list, with nodes having a value and a list of neighbors, create a deep copy (clone) of the graph.
