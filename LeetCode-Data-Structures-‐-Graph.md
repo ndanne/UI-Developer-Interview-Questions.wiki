@@ -30,9 +30,44 @@ Constraints:
 > * Each interval has length 2.
 > * 0 <= starti <= endi <= 10^4
 
-## ## Graph
+### 3. Non-overlapping Intervals
+Given a list of intervals [start, end], find the minimum number of intervals needed to remove to make the remaining intervals non-overlapping.
 
-### ### 1. Clone Graph
+Example 1: Input: `intervals = [[1,2],[2,3],[3,4],[1,3]]`
+Output: 1
+Explanation: _Removing [1,3] makes the rest non-overlapping._
+
+Example 2: Input: `intervals = [[1,2],[1,2],[1,2]]`
+Output: 2
+Explanation: Need to remove two [1,2] to make the rest non-overlapping.
+
+### 4. Meeting Rooms
+Given an array of meeting time intervals consisting of start and end times `[[s1,e1],[s2,e2],...] (si < ei),` determine if a person could attend all meetings.
+_NB: (0,8),(8,10) is not conflict at 8_
+
+Example 1:
+Input: `[[0,30],[5,10],[15,20]]`
+Output: false
+
+Example 2:
+Input: `[[7,10],[2,4]]`
+Output: true
+
+### 5. Meeting Rooms II
+Given a list of meeting time intervals where each interval contains a start and end time, determine the minimum number of conference rooms required to hold all the meetings without overlap.
+_Each room can host one meeting at a time._
+
+Example 1:
+Input: `[[0, 30], [5, 10], [15, 20]]`
+Output: 2
+
+Example 2:
+Input: `[[7, 10], [2, 4]]`
+Output: 1
+
+## Graph
+
+### 1. Clone Graph
 
 Given a connected undirected graph represented as an adjacency list, with nodes having a value and a list of neighbors, create a deep copy (clone) of the graph.
 Each node in the graph has an integer value, and the graph is represented by a list of its adjacency lists.
@@ -64,7 +99,7 @@ There are no repeated edges and no self-loops in the graph.
 The Graph is connected and all nodes can be visited starting from the given node.
 
 
-2. Course Schedule
+### 2. Course Schedule
 
 There are a total of numCourses courses you have to take, labeled from 0 to numCourses-1. You are given an array prerequisites where prerequisites[i] = **[ai, bi] **indicates that you must take course bi first if you want to take course ai.
 
@@ -89,7 +124,7 @@ prerequisites[i].length == 2
 0 <= ai, bi < numCourses
 All the pairs prerequisites[i] are unique.
 
-3. Pacific Atlantic Waterflow
+### 3. Pacific Atlantic Waterflow
 
 You have a rectangular island with heights given for each cell. Water can flow from a cell to its neighboring cells if they are at the same or lower height. The island is bordered by the Pacific Ocean on the left and top, and the Atlantic Ocean on the right and bottom.
 Find and return the coordinates of cells where water can flow to both the Pacific and Atlantic Oceans.
@@ -105,7 +140,7 @@ Example 2:
 Input: heights = `[[1]]`
 Output: `[[0,0]]`
 
-### ### 4. Number of Islands
+### 4. Number of Islands
 
 Count the number of islands in a 2D grid, where each '1' represents land, and '0' represents water. Islands are connected vertically or horizontally, and are surrounded by water on all sides.
 
@@ -126,7 +161,7 @@ Input: grid = `[
   ["0","0","0","1","1"]
 ]`
 
-### ### 5. Alien Dictionary
+### 5. Alien Dictionary
 
 You are given a list of non-empty words sorted lexicographically in a new alien language. Find and return the order of letters in this language.
 
@@ -183,7 +218,7 @@ Example 2:
 Input: n = 5, edges = [[0,1], [1,2], [2,3], [1,3], [1,4]]
 Output: false
 
-### ### 6. Number of Connected Components in an Undirected Graph
+### 6. Number of Connected Components in an Undirected Graph
 
 Given n nodes labeled from 0 to n-1 and a list of undirected edges (each edge represented by a pair of nodes), find the number of connected components in the undirected graph.
 Example 1:
