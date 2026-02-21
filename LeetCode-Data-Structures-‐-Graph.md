@@ -1,7 +1,9 @@
+## ## Graph
+### ### 1. Clone Graph
 
-1. Clone Graph
 Given a connected undirected graph represented as an adjacency list, with nodes having a value and a list of neighbors, create a deep copy (clone) of the graph.
 Each node in the graph has an integer value, and the graph is represented by a list of its adjacency lists.
+
 `class Node {
     public int val;
     public List neighbors;
@@ -30,6 +32,7 @@ The Graph is connected and all nodes can be visited starting from the given node
 
 
 2. Course Schedule
+
 There are a total of numCourses courses you have to take, labeled from 0 to numCourses-1. You are given an array prerequisites where prerequisites[i] = **[ai, bi] **indicates that you must take course bi first if you want to take course ai.
 
 For example, _the pair [0, 1], indicates that to take course 0 you have to first take course 1._
@@ -54,6 +57,7 @@ prerequisites[i].length == 2
 All the pairs prerequisites[i] are unique.
 
 3. Pacific Atlantic Waterflow
+
 You have a rectangular island with heights given for each cell. Water can flow from a cell to its neighboring cells if they are at the same or lower height. The island is bordered by the Pacific Ocean on the left and top, and the Atlantic Ocean on the right and bottom.
 Find and return the coordinates of cells where water can flow to both the Pacific and Atlantic Oceans.
 
@@ -68,7 +72,8 @@ Example 2:
 Input: heights = `[[1]]`
 Output: `[[0,0]]`
 
-4. Number of Islands
+### ### 4. Number of Islands
+
 Count the number of islands in a 2D grid, where each '1' represents land, and '0' represents water. Islands are connected vertically or horizontally, and are surrounded by water on all sides.
 
 Example 1:
@@ -88,6 +93,80 @@ Input: grid = `[
   ["0","0","0","1","1"]
 ]`
 
+### ### 5. Alien Dictionary
 
+You are given a list of non-empty words sorted lexicographically in a new alien language. Find and return the order of letters in this language.
 
+Assumptions:
+* * All letters are lowercase.
+* * The dictionary is invalid if a string a is a prefix of string b and b appears before a.
+* * If the order is invalid, return an empty string.
+* * There might be multiple valid orders, return the smallest in normal lexicographical order.
 
+Example 1:
+Input：["wrt","wrf","er","ett","rftt"]
+Output："wertf"
+
+Explanation：
+from "wrt"and"wrf" ,we can get 't'<'f'
+from "wrt"and"er" ,we can get 'w'<'e'
+from "er"and"ett" ,we can get 'r'<'t'
+from "ett"and"rftt" ,we can get 'e'<'r'
+So return "wertf"
+
+Example 2:
+Input：["z","x"]
+Output："zx"
+Explanation：
+from "z" and "x"，we can get 'z' < 'x'
+So return "zx"
+
+Example 3:
+Input:
+[
+  "z",
+  "x",
+  "z"
+]
+Output: "" 
+Explanation: The order is invalid, so return "".
+
+Example 4:
+Input: ["apple"]
+Output: "aelp"
+
+### ### 5. Graph Valid Tree
+Given `n` nodes labeled from 0 to `n-1` and a list of undirected edges (each edge represented by a pair of nodes), determine if these edges form a valid tree.
+
+__A valid tree has the following properties:__
+1. 1. It must have n-1 edges to connect n nodes without forming any cycles.
+1. 2. All nodes must be connected.
+
+Example 1:
+Input: n = 5, edges = [[0,1], [0,2], [0,3], [1,4]]
+Output: true
+
+Example 2:
+Input: n = 5, edges = [[0,1], [1,2], [2,3], [1,3], [1,4]]
+Output: false
+
+### ### 6. Number of Connected Components in an Undirected Graph
+
+Given n nodes labeled from 0 to n-1 and a list of undirected edges (each edge represented by a pair of nodes), find the number of connected components in the undirected graph.
+Example 1:
+Input: n = 5, edges = [[0, 1], [1, 2], [3, 4]]
+     0          3
+     |          |
+     1 --- 2    4
+Output: 2
+
+Example 2:
+Input: n = 5, edges = [[0, 1], [1, 2], [2, 3], [3, 4]]
+     0           4
+     |           |
+     1 --- 2 --- 3
+Output: 1
+
+Note:
+No duplicate edges will appear in edges.
+Since all edges are undirected, [0, 1] is the same as [1, 0] and will not appear together in edges.
