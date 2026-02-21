@@ -203,7 +203,7 @@ Example 4:
 Input: ["apple"]
 Output: "aelp"
 
-### ### 5. Graph Valid Tree
+### 5. Graph Valid Tree
 Given `n` nodes labeled from 0 to `n-1` and a list of undirected edges (each edge represented by a pair of nodes), determine if these edges form a valid tree.
 
 __A valid tree has the following properties:__
@@ -211,25 +211,25 @@ __A valid tree has the following properties:__
 1. 2. All nodes must be connected.
 
 Example 1:
-Input: n = 5, edges = [[0,1], [0,2], [0,3], [1,4]]
+Input: n = 5, edges = `[[0,1], [0,2], [0,3], [1,4]]`
 Output: true
 
 Example 2:
-Input: n = 5, edges = [[0,1], [1,2], [2,3], [1,3], [1,4]]
+Input: n = 5, edges = `[[0,1], [1,2], [2,3], [1,3], [1,4]]`
 Output: false
 
 ### 6. Number of Connected Components in an Undirected Graph
 
 Given n nodes labeled from 0 to n-1 and a list of undirected edges (each edge represented by a pair of nodes), find the number of connected components in the undirected graph.
 Example 1:
-Input: n = 5, edges = [[0, 1], [1, 2], [3, 4]]
+Input: n = 5, edges = `[[0, 1], [1, 2], [3, 4]]`
      0          3
      |          |
      1 --- 2    4
 Output: 2
 
 Example 2:
-Input: n = 5, edges = [[0, 1], [1, 2], [2, 3], [3, 4]]
+Input: n = 5, edges = `[[0, 1], [1, 2], [2, 3], [3, 4]]`
      0           4
      |           |
      1 --- 2 --- 3
