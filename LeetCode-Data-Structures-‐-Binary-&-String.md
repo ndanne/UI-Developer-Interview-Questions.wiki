@@ -81,29 +81,89 @@ Explanation: The string contains valid pairs of parentheses, square brackets, an
 ### 12. Valid Palindrome
 Given a string s, determine if it is a palindrome after converting all uppercase letters to lowercase and removing all non-alphanumeric characters. A palindrome is a phrase that reads the same forwards and backwards.
 
+### 13. Longest Palindromic Substring
+Given a string s, find and return the longest palindromic substring within s.
+
+Examples:
+* * Input: s = "babad"
+> > Output: "bab"
+> > Explanation: "aba" is also a valid palindromic substring.
+* * Input: s = "cbbd"
+* * Output: "bb"
+
+### 14. Palindromic Substrings
+Given a string s, find and return the number of palindromic substrings it contains.
+A string is considered a palindrome if it reads the same backward as forward.
+A substring is a contiguous sequence of characters within the string.
+
+Examples:
+* * Input: s = "abc"
+> > Output: 3
+* * Explanation: Three palindromic substrings: "a", "b", "c".
+
+* * Input: s = "aaa"
+* * Output: 6
+* * Explanation: Six palindromic substrings: "a", "a", "a", "aa", "aa", "aaa".
 
 
 ***
 
-## Interval
+## Matrix
 
-6. Insert Interval
+### 6. Set Matrix Zeroes
+Given an m x n integer matrix matrix, if an element is 0, set its entire row and column to 0's.  You must do it in place. 
+<img width="641" height="241" alt="image" src="https://github.com/user-attachments/assets/3403c3c7-73cd-4822-a696-5150028dd1eb" />
+Input: matrix = `[[0,1,2,0],[3,4,5,2],[1,3,1,5]]`
+Output: `[[0,0,0,0],[0,4,5,0],[0,3,1,0]]`
 
-7. Merge Interval
+### 7. Spiral Order Traversal [Spiral Matrix]
+Given a matrix of size m x n, return its elements in spiral order.
+<img width="242" height="242" alt="image" src="https://github.com/user-attachments/assets/11b8024a-b702-4a7f-9ba9-9b325d62ebb8" />
 
-8. Non-overlapping Intervals
+### 8. Rotate Image
+You are given an n x n 2D matrix(square) representing an image, rotate the image by 90 degrees (clockwise).
 
-9. Meeting Rooms
+__You have to rotate the image in-place, which means you have to modify the input 2D matrix directly. DO NOT allocate another 2D matrix and do the rotation.__
 
-10. Meeting Rooms II
-Given a list of meeting time intervals where each interval contains a start and end time, determine the minimum number of conference rooms required to hold all the meetings without overlap.
 
-Each room can host one meeting at a time.
+
+### 9. Rotate Image (anti-clockwise)
+You are given a square matrix matrix. Rotate the matrix anti-clockwise by 90 degree.
+__Note: Solve this problem in O(1) space.__
+Example 1 (2x2)
+Input:
+`[ 1  2 ]
+[ 3  4 ]`
+ 
+Output (90° Anti-Clockwise):
+`[ 2  4 ]
+[ 1  3 ]`
+
+Example 2 (3x3)
+* Input:
+`[ 1  2  3 ]
+[ 4  5  6 ]
+[ 7  8  9 ]`
+ 
+* Output (90° Anti-Clockwise):
+`[ 3  6  9 ]
+[ 2  5  8 ]
+[ 1  4  7 ]`
+
+### 10. Word Search
+Given an m x n grid of characters board and a string word, the goal is to determine if word can be formed by using characters from board where adjacent cells (horizontally or vertically) in the grid are used only once.
 
 Example 1:
-Input: [[0, 30], [5, 10], [15, 20]]
-Output: 2
+Input:
+board = `[["A","B","C","E"],
+         ["S","F","C","S"],
+         ["A","D","E","E"]]`
+word = "ABCCED"
+Output: true
 
-Example 2:
-Input: [[7, 10], [2, 4]]
-Output: 1
+Constraints:
+* m equals the length of board
+* n equals the length of board[i]
+* 1 <= m, n <= 6
+* 1 <= word.length <= 15
+* board and word consist of only lowercase and uppercase English letters.
