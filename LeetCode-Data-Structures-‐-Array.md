@@ -1,15 +1,16 @@
 Top 75 LeetCode Data Structures and Algorithms Questions for Coding Interviews.
 
-**Array**
-1. Two Sum
+## Array
+
+### 1. Two Sum
 _You are given an array of integers nums and an integer target. Your task is to find two distinct indices i and j such that the sum of nums[i] and nums[j] is equal to the target. You can assume that each input will have exactly one solution, and you may not use the same element twice._
 
-2. Best Time to Buy and Sell Stock 
+### 2. Best Time to Buy and Sell Stock 
 You are given an array prices where **prices[i]** is the price of a given stock on the ith day.
 Your goal is to find the maximum profit you can make by choosing one day to buy a stock and a different future day to sell it.
 Return the maximum profit you can achieve from this transaction. If you cannot achieve any profit, return 0.
 
-3. Contains Duplicate
+### 3. Contains Duplicate
 For a given array of integers, nums, return true if it contains duplicates. Otherwise, return false.
 
 Example 1:
@@ -17,7 +18,7 @@ Input: nums = [1,2,3,1], Output: true
 Example 2:
 Input: nums = [1,2,3,4], Output: false 
 
-4. Product of Array Except Self
+### 4. Product of Array Except Self
 Given an integer array nums, return an array answer such that answer[i] is equal to the product of all the elements of nums except nums[i].
 
 The product of any prefix or suffix of nums is guaranteed to fit in a 32-bit integer.
@@ -33,7 +34,7 @@ Constraints: 2 <= nums.length <= 10^5 ,    -30 <= nums[i] <= 30
 Solve this problem in O(1) space. (Output array does not count in space complexity.)
 
 
-5. Maximum Subarray
+### 5. Maximum Subarray
 
 Given an integer array nums, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum. 
 
@@ -48,7 +49,7 @@ _Explanation:_ The subarray [5,4,-1,7,8] has the largest sum 23.
 -10^4 <= nums[i] <= 10^4
 Follow-up: Can you solve this problem in linear time and constant space?
 
-6. Maximum Product Subarray
+### 6. Maximum Product Subarray
 Given an integer array nums, find a contiguous subarray within the array that has the largest product of its elements, and return that product.
 The test cases are designed so that the result will fit within a 32-bit signed integer.
 
@@ -67,7 +68,7 @@ NB: The product of any prefix or suffix of nums is guaranteed to fit within a 32
 Follow up: Solve this problem in linear time and constant space.
 
 
-7. Find Minimum in Rotated Sorted Array
+### 7. Find Minimum in Rotated Sorted Array
 Suppose you have an array of unique integers, initially sorted in ascending order. This array was rotated between 1 and n times, where n is the length of the array. For example:
 
 * [4,5,6,7,0,1,2] is the result of rotating [0,1,2,4,5,6,7] four times.
@@ -82,7 +83,7 @@ _Explanation_: The original array was [1,2,3,4,5] rotated 3 times.
 **Example 2**: Input: nums = [4,5,6,7,0,1,2], Output: 0
 _Explanation:_ The original array was [0,1,2,4,5,6,7] and it was rotated 4 times.
 
-8. Search in Rotated Sorted Array
+### 8. Search in Rotated Sorted Array
 You are given an integer array nums that is initially sorted in ascending order with distinct values. However, nums may have been rotated at an unknown pivot index k (where 1 <= k < nums.length). This rotation rearranges the elements to create a new array: [nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]] (0-indexed). For instance, [0,1,2,4,5,6,7] could be rotated at pivot index 3 to produce [4,5,6,7,0,1,2].
 
 Given the array nums after the possible rotation and an integer target, your task is to find the index of target in nums. If target is not in nums, return -1.
@@ -94,7 +95,7 @@ Input: nums = [4,5,6,7,0,1,2], target = 0, Output: 4
 Example 2:
 Input: nums = [4,5,6,7,0,1,2], target = 3, Output: -1
 
-9. 3 Sum
+### 9. 3 Sum
 
 Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.
 Notice that the solution set must not contain duplicate triplets.
@@ -122,7 +123,7 @@ _Explanation_: The only possible triplet sums up to 0.
 3 <= nums.length <= 3000
 -105 <= nums[i] <= 105
 
-10. Container With Most Water
+### 10. Container With Most Water
 You are given an integer array height of length n. There are n vertical lines drawn such that the two endpoints of the ith line are (i, 0) and (i, height[i]).
 Find two lines that together with the x-axis form a container, such that the container contains the most water.
 Return the maximum amount of water a container can store.
